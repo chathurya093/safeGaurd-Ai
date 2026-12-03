@@ -101,17 +101,5 @@ npm run dev
 
 ---
 
-## Project Presentation & Team
 
-- Presentation deck included: [`SafeGuard_AI_Presentation.pptx`](./SafeGuard_AI_Presentation.pptx)
-- **Team Members:**
-  1. **Chathurya**
-  2. **Mamatha**
-  3. **Neha Sanjana**
-  4. **Mayur**
 
----
-
-## License
-
-This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details.
