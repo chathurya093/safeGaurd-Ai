@@ -1,0 +1,13 @@
+{
+  "name": "safeguard-ai",
+  "version": "1.0.0",
+  "description": "SafeGuard AI - Construction Site PPE Safety Detection System",
+  "private": true,
+  "scripts": {
+    "start": "start.bat",
+    "backend": "cd backend && venv\\Scripts\\python.exe -m uvicorn main:app --reload --host 0.0.0.0 --port 8000",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "cd frontend && npm run dev",
+    "stop": "stop.bat"
+  }
+}

@@ -1,0 +1,27 @@
+# Dependencies & Environments
+node_modules/
+frontend/node_modules/
+backend/venv/
+venv/
+.venv/
+
+# Build & Cache
+frontend/dist/
+**/__pycache__/
+*.pyc
+*.pyo
+.vite/
+
+# Database, Backups & Sensitive User/Session Logs
+*.db
+*.sqlite
+*.sqlite3
+storage/backups/
+backend/uploads/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.pptx
+*.log
